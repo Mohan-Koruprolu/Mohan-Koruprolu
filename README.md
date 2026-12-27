@@ -8,6 +8,10 @@ I work on Linux-based compute infrastructure at Synopsys, focusing on production
 
 [LinkedIn](https://www.linkedin.com/in/mohan-koruprolu/) · [GitHub repositories](https://github.com/Mohan-Koruprolu?tab=repositories)
 
+## Engineering documentation and learning guide
+
+**[Open the complete portfolio learning guide](docs/portfolio-learning-guide.md)** — seven project handbooks with architecture, sequence and failure diagrams, code walkthroughs, runbooks, verification evidence and interview preparation.
+
 ## Featured systems engineering projects
 
 | Project | Engineering focus | Evidence |
@@ -16,7 +20,7 @@ I work on Linux-based compute infrastructure at Synopsys, focusing on production
 | [Ubuntu Infrastructure Failure Lab](https://github.com/Mohan-Koruprolu/ubuntu-infrastructure-failure-lab) | DNS/TCP diagnostics, Kubernetes endpoint failure and recovery | [Regression investigation and successful cluster rerun](https://github.com/Mohan-Koruprolu/ubuntu-infrastructure-failure-lab/actions/runs/52087280307) |
 | [Production Platform Engineering](https://github.com/Mohan-Koruprolu/production-platform-engineering) | Non-root container, Kubernetes rollout/readiness, Terraform configuration | [Docker](https://github.com/Mohan-Koruprolu/production-platform-engineering/actions/runs/52084982529) · [Kubernetes](https://github.com/Mohan-Koruprolu/production-platform-engineering/actions/runs/52084982523) · [Terraform apply/destroy](https://github.com/Mohan-Koruprolu/production-platform-engineering/actions/runs/52087629603) |
 | [Incident Intelligence](https://github.com/Mohan-Koruprolu/incident-intelligence) | Alertmanager HTTP ingestion, SQLite deduplication, event correlation and quantitative evaluation | [Synthetic benchmark: 100,000 events](https://github.com/Mohan-Koruprolu/incident-intelligence/actions/runs/52084953674) |
-| [Distributed Storage Lab](https://github.com/Mohan-Koruprolu/distributed-storage-lab) | Replica availability, checksum recovery and Ceph evidence collection | [MicroCeph lab workflow and results](https://github.com/Mohan-Koruprolu/distributed-storage-lab/actions/workflows/microceph.yml) |
+| [Distributed Storage Lab](https://github.com/Mohan-Koruprolu/distributed-storage-lab) | Replica availability, checksum recovery and Ceph evidence collection | [Local tests passed](https://github.com/Mohan-Koruprolu/distributed-storage-lab/actions/runs/52087621872) · [MicroCeph investigation: incomplete](https://github.com/Mohan-Koruprolu/distributed-storage-lab/actions/runs/52087621862) |
 | [Ubuntu Upstream Engineering](https://github.com/Mohan-Koruprolu/ubuntu-upstream-engineering) | Historical bug reproduction, patch regression tests and synthetic Debian packaging | [Upstream compatibility reproduction](https://github.com/Mohan-Koruprolu/ubuntu-upstream-engineering/actions/runs/52087625762) · [Debian lab](https://github.com/Mohan-Koruprolu/ubuntu-upstream-engineering/actions/runs/52087625845) |
 | [Linux Process Inspector](https://github.com/Mohan-Koruprolu/linux-process-inspector) | Process states, resource usage, filesystem capacity and permission auditing | [Documentation and source](https://github.com/Mohan-Koruprolu/linux-process-inspector) |
 
