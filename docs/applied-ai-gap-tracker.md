@@ -1,8 +1,8 @@
-# Applied AI portfolio: evidence and remaining gaps
+# Applied AI systems — engineering roadmap and validation
 
-This tracker concerns the software/applied AI portfolio and not an official hiring score. Personal projects do not substitute for professional experience. All three implementations are AI-assisted; independently run, review and extend before claiming authorship or expertise.
+This document records implemented capabilities, reproducible checks and outstanding engineering work across RetailIQ, SentinelAI and DDPM Lab. The implementations were developed with AI assistance.
 
-| Requirement | Evidence | Remaining work |
+| Capability | Evidence | Remaining work |
 |---|---|---|
 | Python, SQL, data engineering | RetailIQ PostgreSQL warehouse and Olist public-data CI | Broader ETL scale, data quality and lineage |
 | RAG/vector databases | pgvector HNSW index, persisted chunks/model IDs, hybrid ranking in both projects | Neural embedding model verification and independent labeled retrieval evaluation |
@@ -14,16 +14,14 @@ This tracker concerns the software/applied AI portfolio and not an official hiri
 | ML training/model serving | DDPM Lab training, held-out MSE and checkpoint API CI | Larger dataset, image model, serving SLOs |
 | Real-world data | Olist aggregate verification; Loghub no-metrics abstention smoke | Ground-truth RCA and retrieval labels; real paired telemetry |
 | Governance | Bounded tools, read-only transactions, confirmation and abstention | Threat model, external auth, tenant isolation, security audit |
-| Professional applied AI experience | Resume describes multi-agent RCA framework at Synopsys | Verify scope, actual individual contribution, dates, architecture and measured impact; do not fabricate |
-| Standalone projects | Isolated directories with READMEs, featured profile links | Create separate repos and pin manually if desired |
 
-## Interview readiness
+## Reproduction and design review
 
 1. Re-run local Compose and inspect the API execution trace, SQL and returned source IDs.
-2. Explain why an embedding index and lexical rank fusion are complementary, and what would be needed to measure retrieval recall.
+2. Compare embedding similarity and lexical rank fusion on labeled queries to measure retrieval recall.
 3. Inject a transient tool failure and show bounded retry; explain why the graph does not resume across process restarts.
-4. Walk through a database bottleneck, competing hypotheses and a no-metrics case; explain why the system abstains.
-5. Train the DDPM lab and explain forward noising, timestep conditioning, MSE and reverse sampling.
+4. Reproduce a database bottleneck, competing hypotheses and a no-metrics case; verify abstention behavior.
+5. Train the DDPM lab and inspect forward noising, timestep conditioning, MSE and reverse sampling.
 6. Review AWS template, runtime-vs-migration identities, private networking, model authorization and estimated costs before any deployment.
 
 ## Evidence links
@@ -31,10 +29,10 @@ This tracker concerns the software/applied AI portfolio and not an official hiri
 - [RetailIQ platform guide](https://github.com/Mohan-Koruprolu/Machine-Learning/blob/main/retailiq/PLATFORM.md)
 - [SentinelAI platform guide](https://github.com/Mohan-Koruprolu/incident-intelligence/blob/main/sentinelai/PLATFORM.md)
 - [DDPM training and serving lab](https://github.com/Mohan-Koruprolu/Machine-Learning/tree/main/ddpm-lab)
-- [RetailIQ integration CI](https://github.com/Mohan-Koruprolu/Machine-Learning/actions/runs/52278773912)
-- [SentinelAI integration CI](https://github.com/Mohan-Koruprolu/incident-intelligence/actions/runs/52278781216)
+- [RetailIQ integration CI](https://github.com/Mohan-Koruprolu/Machine-Learning/actions/runs/52279080344)
+- [SentinelAI integration CI](https://github.com/Mohan-Koruprolu/incident-intelligence/actions/runs/52279087405)
 - [Olist public data CI](https://github.com/Mohan-Koruprolu/Machine-Learning/actions/runs/52278583471)
 - [Public Linux log smoke CI](https://github.com/Mohan-Koruprolu/incident-intelligence/actions/runs/52278589484)
 - [PyTorch training and serving CI](https://github.com/Mohan-Koruprolu/Machine-Learning/actions/runs/52278535172)
 
-No employer data, internal code, paid AWS resources, live external model call or claims of Apple affiliation are involved.
+No proprietary data or internal code is required. Paid AWS resources and live external model inference have not been used in the recorded checks.
