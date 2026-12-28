@@ -12,6 +12,18 @@ I work on Linux-based compute infrastructure at Synopsys, focusing on production
 
 **[Open the complete portfolio learning guide](docs/portfolio-learning-guide.md)** — seven project handbooks with architecture, sequence and failure diagrams, code walkthroughs, runbooks, verification evidence and interview preparation.
 
+## Featured applied AI engineering projects
+
+| Project | Engineering focus | Reproducible evidence |
+|---|---|---|
+| [RetailIQ v2](https://github.com/Mohan-Koruprolu/Machine-Learning/tree/main/retailiq) | LangGraph, LangChain tools, governed SQL analytics, persistent pgvector retrieval, FastAPI, observability | [Platform integration](https://github.com/Mohan-Koruprolu/Machine-Learning/actions/runs/52278773912) · [Olist real-data import and aggregate check](https://github.com/Mohan-Koruprolu/Machine-Learning/actions/runs/52278583471) |
+| [SentinelAI v2](https://github.com/Mohan-Koruprolu/incident-intelligence/tree/main/sentinelai) | Multi-evidence graph, PostgreSQL incident memory, runbook retrieval, approval, abstention | [Platform integration](https://github.com/Mohan-Koruprolu/incident-intelligence/actions/runs/52278781216) · [Public Linux log abstention check](https://github.com/Mohan-Koruprolu/incident-intelligence/actions/runs/52278589484) |
+| [DDPM Lab](https://github.com/Mohan-Koruprolu/Machine-Learning/tree/main/ddpm-lab) | PyTorch noise-prediction training, held-out evaluation, checkpoint and bounded inference API | [CPU training and serving CI](https://github.com/Mohan-Koruprolu/Machine-Learning/actions/runs/52278535172) |
+
+The AI platforms provide offline deterministic baselines and optional local/Bedrock model adapters. AWS templates are deployment references, not live cloud deployments. Public dataset smoke tests are not proof of independent semantic retrieval or RCA accuracy.
+
+**[Applied AI portfolio gap tracker and verification checklist](docs/applied-ai-gap-tracker.md)**
+
 ## Featured systems engineering projects
 
 | Project | Engineering focus | Evidence |
